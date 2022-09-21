@@ -11,3 +11,4 @@ Reunion 20/9
 2) clonar los repos y crear las ramas
 3) crear us en base a los requerimentos
 4) buscar una herramienta para los Sprint
+5) definir las proximas reuniones ( ceremonias)
