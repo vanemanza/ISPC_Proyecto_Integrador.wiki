@@ -6,3 +6,7 @@ Se eligieron los dos posibles proyectos a desarrollar, se completó la planilla 
 Próxima reunión: 17/9 a las 15 hs - Tema a definir.
 
 
+Reunion 20/9
+1) completar entre todos el documento de requerimentos
+2) clonar los repos y crear las ramas
+3) crear us en base a los requerimentos
