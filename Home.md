@@ -10,3 +10,4 @@ Reunion 20/9
 1) completar entre todos el documento de requerimentos
 2) clonar los repos y crear las ramas
 3) crear us en base a los requerimentos
+4) buscar una herramienta para los Sprint
