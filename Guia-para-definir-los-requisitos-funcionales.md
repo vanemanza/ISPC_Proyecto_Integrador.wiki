@@ -1,3 +1,6 @@
+* ver diferencia entre requisito y requerimento
+* los requerimentos del sistema son las características que el sistema debe poseer
+
 ### Requisitos funcionales del sitio web
 
 Estos requisitos se obtendrán a partir de los intereses manifestados tanto por el responsable del sitio web, como de las personas que tendrán que interactuar directamente con él.
