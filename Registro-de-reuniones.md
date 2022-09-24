@@ -7,27 +7,27 @@ Próxima reunión: 17/9 a las 15 hs - Tema a definir.
 
 ***
 
-### **Reunion 20/9**
+### **Reunión 20/9**
 1) completar entre todos el documento de requerimientos https://docs.google.com/document/d/1pUuQ_rxTeEgVTP_UmnEX-8149yOC9rdeWEHlm5n4m4s/edit?usp=sharing
 
    antes de subir el documento final completo, revisar de borrar todo el texto de referencia en color azul.  
 
 2) clonar los repos y crear las ramas
 
-   **Maria**, hacer un pull de develop para actualizar su rama.
+   **María**, hacer un pull de develop para actualizar su rama.
 
    **Todxs**, cada vez que vayamos a hacer una modificación en nuestro repo local, pararnos en la rama desarrollo, hacer GIT PULL para 
    traer posibles cambios que existan en el repositorio remoto, ir a nuestra rama desarrolladorXXX y hacer un GIT MERGE DESARROLLO 
-   para actualizarla, y recien empezar a trabajar, para reducir la posibilidad de que surjan conflictos cuando hagamos PUSH al repo 
+   para actualizarla, y recién empezar a trabajar, para reducir la posibilidad de que surjan conflictos cuando hagamos PUSH al repo 
    remoto.
 
-3) crear us en base a los requerimentos
+3) crear us en base a los requerimientos
 4) buscar una herramienta para los Sprint
-5) definir las proximas reuniones (ceremonias)
+5) definir las próximas reuniones (ceremonias)
 
 
 ***
-### **Reunion 24/9**
+### **Reunión 24/9**
 
 Posibles temas a tratar hoy 24-9-2022
 
@@ -41,7 +41,17 @@ En el Sprint 0 avanzar con las fases 1 y 2:
 * requisitos funcionales                                                         
 * requisitos del sistema
 
-### **Reunion 27/9**
+***
+
+### **Reunión 24/9**
+
+Se completaron puntos del documento de requerimientos tales como: 
+Introducción, alcance, personal involucrados, entre otros.
+Se definieron algunas historias de usuario para nuestro proyecto. 
+
+Próxima Reunión 27/9 15:00 hs.
+Temas a tratar:
 Terminar el documento de requerimientos.
-Chequeear que todos los integrantes clonen el repositorio, creardo sus propias ramas. 
-planear el proxixo sprint
+Chequear que todos los integrantes clonen el repositorio, creando sus propias ramas. 
+planear el próximo sprint.
+***
