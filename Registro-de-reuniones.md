@@ -9,7 +9,7 @@ Próxima reunión: 17/9 a las 15 hs - Tema a definir.
 
 
 ### **Reunion 20/9**
-1) completar entre todos el documento de requerimentos https://docs.google.com/document/d/1iEXh7x6SQDkE3eHRmyorb-XhyrTbhQ1DIRcx3zFQnuM/edit
+1) completar entre todos el documento de requerimientos https://docs.google.com/document/d/1pUuQ_rxTeEgVTP_UmnEX-8149yOC9rdeWEHlm5n4m4s/edit?usp=sharing
 
    antes de subir el documento final completo, revisar de borrar todo el texto de referencia en color azul.  
 
