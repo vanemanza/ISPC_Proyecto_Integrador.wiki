@@ -7,7 +7,6 @@ Próxima reunión: 17/9 a las 15 hs - Tema a definir.
 
 ***
 
-
 ### **Reunion 20/9**
 1) completar entre todos el documento de requerimientos https://docs.google.com/document/d/1pUuQ_rxTeEgVTP_UmnEX-8149yOC9rdeWEHlm5n4m4s/edit?usp=sharing
 
@@ -24,10 +23,11 @@ Próxima reunión: 17/9 a las 15 hs - Tema a definir.
 
 3) crear us en base a los requerimentos
 4) buscar una herramienta para los Sprint
-5) definir las proximas reuniones ( ceremonias)
+5) definir las proximas reuniones (ceremonias)
 
 
 ***
+### **Reunion 24/9**
 
 Posibles temas a tratar hoy 24-9-2022
 
@@ -41,4 +41,7 @@ En el Sprint 0 avanzar con las fases 1 y 2:
 * requisitos funcionales                                                         
 * requisitos del sistema
 
-
+### **Reunion 27/9**
+Terminar el documento de requerimientos.
+Chequeear que todos los integrantes clonen el repositorio, creardo sus propias ramas. 
+planear el proxixo sprint
