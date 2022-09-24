@@ -31,7 +31,8 @@ Próxima reunión: 17/9 a las 15 hs - Tema a definir.
 
 Posibles temas a tratar hoy 24-9-2022
 
- Link de guía con las fases o procesos del CICLO DE VIDA DEL SOFTWARE  https://acceso.ispc.edu.ar/mod/book/view.php?id=32064&chapterid=4265
+ Link de guía con las fases o procesos del CICLO DE VIDA DEL SOFTWARE  https://ungoti.com/es/soluciones/desarrollo-de-software/sdlc/
+
 En el Sprint 0 avanzar con las fases 1 y 2:
 
 1) _COMUNICACION_: ponernos en situación de cliente, hacer un brainstorming de necesidades concretas del software solicitado (mirifa.net)
