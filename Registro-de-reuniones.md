@@ -30,6 +30,11 @@ Próxima reunión: 17/9 a las 15 hs - Tema a definir.
 Posibles temas a tratar hoy 24-9-2022
 
  Link de guía con las fases o procesos del CICLO DE VIDA DEL SOFTWARE  https://acceso.ispc.edu.ar/mod/book/view.php?id=32064&chapterid=4265
+En el Sprint 0 avanzar con las fases 1 y 2:
 
 1) _COMUNICACION_: ponernos en situación de cliente, hacer un brainstorming de necesidades concretas del software solicitado (mirifa.net)
-2) _PLANIFICACION Y ANALISIS_: 
+2) _PLANIFICACION Y ANALISIS_: Agrupar los requisitos en * requisitos del usuario
+                                                         * requisitos funcionales
+                                                         * requisitos del sistema
+
+
