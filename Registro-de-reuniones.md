@@ -11,6 +11,7 @@ Próxima reunión: 17/9 a las 15 hs - Tema a definir.
 ### **Reunion 20/9**
 1) completar entre todos el documento de requerimentos https://docs.google.com/document/d/1iEXh7x6SQDkE3eHRmyorb-XhyrTbhQ1DIRcx3zFQnuM/edit
    antes de subir el documento final completo, revisar de borrar todo el texto de referencia en color azul.
+   Link de guía con las fases o procesos del CICLO DE VIDA DEL SOFTWARE  https://acceso.ispc.edu.ar/mod/book/view.php?id=32064&chapterid=4265
 2) clonar los repos y crear las ramas
 
    **Maria**, hacer un pull de develop para actualizar su rama.
