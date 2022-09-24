@@ -50,7 +50,7 @@ Introducción, alcance, personal involucrados, entre otros.
 Se definieron algunas historias de usuario para nuestro proyecto. 
 
 Próxima Reunión 27/9 15:00 hs.
-Temas a tratar:
+*Temas a tratar:
 Terminar el documento de requerimientos.
 Chequear que todos los integrantes clonen el repositorio, creando sus propias ramas. 
 planear el próximo sprint.
