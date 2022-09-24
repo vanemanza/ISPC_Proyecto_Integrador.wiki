@@ -11,9 +11,7 @@ Próxima reunión: 17/9 a las 15 hs - Tema a definir.
 ### **Reunion 20/9**
 1) completar entre todos el documento de requerimentos https://docs.google.com/document/d/1iEXh7x6SQDkE3eHRmyorb-XhyrTbhQ1DIRcx3zFQnuM/edit
 
-   antes de subir el documento final completo, revisar de borrar todo el texto de referencia en color azul.
-
-   Link de guía con las fases o procesos del CICLO DE VIDA DEL SOFTWARE  https://acceso.ispc.edu.ar/mod/book/view.php?id=32064&chapterid=4265
+   antes de subir el documento final completo, revisar de borrar todo el texto de referencia en color azul.  
 
 2) clonar los repos y crear las ramas
 
@@ -27,3 +25,11 @@ Próxima reunión: 17/9 a las 15 hs - Tema a definir.
 3) crear us en base a los requerimentos
 4) buscar una herramienta para los Sprint
 5) definir las proximas reuniones ( ceremonias)
+
+
+Posibles temas a tratar hoy 24-9-2022
+
+ Link de guía con las fases o procesos del CICLO DE VIDA DEL SOFTWARE  https://acceso.ispc.edu.ar/mod/book/view.php?id=32064&chapterid=4265
+
+1) _COMUNICACION_: ponernos en situación de cliente, hacer un brainstorming de necesidades concretas del software solicitado (mirifa.net)
+2) _PLANIFICACION Y ANALISIS_: 
