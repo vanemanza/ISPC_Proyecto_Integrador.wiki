@@ -33,8 +33,9 @@ Posibles temas a tratar hoy 24-9-2022
 En el Sprint 0 avanzar con las fases 1 y 2:
 
 1) _COMUNICACION_: ponernos en situación de cliente, hacer un brainstorming de necesidades concretas del software solicitado (mirifa.net)
-2) _PLANIFICACION Y ANALISIS_: Agrupar los requisitos en * requisitos del usuario
-                                                         * requisitos funcionales
-                                                         * requisitos del sistema
+2) _PLANIFICACION Y ANALISIS_: Agrupar los requisitos en 
+* requisitos del usuario                                                         
+* requisitos funcionales                                                         
+* requisitos del sistema
 
 
