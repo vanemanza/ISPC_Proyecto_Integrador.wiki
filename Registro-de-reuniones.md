@@ -27,6 +27,8 @@ Próxima reunión: 17/9 a las 15 hs - Tema a definir.
 5) definir las proximas reuniones ( ceremonias)
 
 
+***
+
 Posibles temas a tratar hoy 24-9-2022
 
  Link de guía con las fases o procesos del CICLO DE VIDA DEL SOFTWARE  https://acceso.ispc.edu.ar/mod/book/view.php?id=32064&chapterid=4265
