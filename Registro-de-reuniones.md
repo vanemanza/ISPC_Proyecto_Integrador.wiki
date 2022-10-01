@@ -58,3 +58,22 @@ Terminar el documento de requerimientos.
 Chequear que todos los integrantes clonen el repositorio, creando sus propias ramas. 
 planear el próximo sprint.
 ***
+***
+**SPRINT 1 **
+### **Proxima Reunión 04/10**
+- Verificar devolucion de la presentacion anterior
+- Definir Tareas a realizar para el Sprint 1
+- Confirmar que todos los usuarios tengan acceso y este configurado el repositorio de manera correcta
+- a definir
+-
+
+### **Proxima Reunión 11/10**
+
+### **Proxima Reunión 18/10**
+
+### **Proxima Reunión 25/10**
+
+
+***
+***
+**SPRINT 2**
