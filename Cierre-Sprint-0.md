@@ -1,15 +1,15 @@
-# CIERRE DE SPRINT 0:
+## CIERRE DE SPRINT 0:
 
-1-Se votó crear cuenta de Drive para unificar los documentos del proyecto e información compartida.
-2-Eliminar mensajes extensos de chat y el uso de whatsapp para pasar actualizaciones de trabajo.
-3-Mejorar la participacion, division de tareas, comunicacion grupal, que todos aporten al proyecto COMPROMETIENDOSE. 
+1. Se votó crear cuenta de Drive para unificar los documentos del proyecto e información compartida.
+1. Eliminar mensajes extensos de chat y el uso de whatsapp para pasar actualizaciones de trabajo.
+1. Mejorar la participacion, division de tareas, comunicacion grupal, que todos aporten al proyecto COMPROMETIENDOSE. 
   Opinar y tener retribucion de los demas de lo que se esta diciendo. 
   Escucharnos, para no tener que repetir tareas o modo de hacer las cosas.
-4- Investigar Jira y Clickup como herramientas nuevas para poder implementarlo a futuro próximo para organizar mejor las tareas. 
-5- Mantener las reuniones semanales (2 minimo) y si se puede sumar una más.
+1. Investigar Jira y Clickup como herramientas nuevas para poder implementarlo a futuro próximo para organizar mejor las tareas. 
+1. Mantener las reuniones semanales (2 minimo) y si se puede sumar una más.
  Porque las tareas se entienden mejor, se exponen de manera mas clara y precisas. Además mejora el clima de trabajo, al conocernos.
-6- Se propuso un nuevo Scum Master para el proyecto: Danna 
-7-Leer documentos de Git que mando Vane, (que estaran en el drive) para estar todos en el mismo nivel en GIT y que a futuro no traiga complicaciones.
+1. Se propuso un nuevo Scum Master para el proyecto: Danna 
+1. Leer documentos de Git que mando Vane, (que estaran en el drive) para estar todos en el mismo nivel en GIT y que a futuro no traiga complicaciones.
 
 ### BACK
 
