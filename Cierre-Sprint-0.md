@@ -38,4 +38,6 @@
  * Modificar requerimientos de usuario. RF03 del doc IE830 Day
  * Crear Cuenta DRIVE. Vivi.
 
+(se adjunta  captura de pantalla de las ideas volcadas en la herramienta Retrotools, utilizada para realizar la ceremonia de retrospectiva)
+
 ![retro_Sprint0](https://user-images.githubusercontent.com/69591758/194706200-315833fe-68c7-4dbe-b6fa-f0ade5de2d66.jpeg)
