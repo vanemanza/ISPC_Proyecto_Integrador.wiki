@@ -18,7 +18,7 @@ Próxima reunión: 17/9 a las 15 hs - Tema a definir.
 
    **María**, hacer un pull de develop para actualizar su rama.
 
-   **Todxs**, cada vez que vayamos a hacer una modificación en nuestro repo local, pararnos en la rama desarrollo, hacer GIT PULL para 
+   **Todxs**, cada vez que vayamos a hacer una modificación en nuestro repo local, pararnos en la rama **develop**, hacer GIT PULL para 
    traer posibles cambios que existan en el repositorio remoto, ir a nuestra rama desarrolladorXXX y hacer un GIT MERGE DESARROLLO 
    para actualizarla, y recién empezar a trabajar, para reducir la posibilidad de que surjan conflictos cuando hagamos PUSH al repo 
    remoto.
