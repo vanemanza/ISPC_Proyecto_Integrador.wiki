@@ -67,7 +67,19 @@ planear el próximo sprint.
 - a definir
 -
 
-### **Proxima Reunión 11/10**
+### **Reunión 10/10**
+
+- Se modificó el prototipo de la página, se redefinieron los botones del header y hacia donde redirecciona.
+- Se definió que en SOBRE NOSOTROS se va a incluir lo que en el prototipo actual está en COMPROMISO CON LA SOCIEDAD.
+- Se modificó la información de la página de INICIO, incluyendo lo que antes estaba en ¿COMO FUNCIONA?
+- Se incluyeron links a redes sociales y preguntas frecuentes en el footer.
+- Se definió el formato del formulario para crear una rifa
+- Se definió el formato de formularios de REGISTRO y LOGIN, cuando un usuario rifador hace click en el boton INGRESAR lo redirecciona al formulario de LOGIN, si aun no está registrado tiene un link para ir al formulario de REGISTRO.
+- Se modificó el diseño de la página de RIFAS ACTUALES, y se definió que la hará Braian
+- Se creó el prototipo de la página de PREGUNTAS FRECUENTES, la hará Braian
+- Se acordó que por ahora no implementaremos nuevas herramientas de gestion de proyectos (JIRA o CLICKUP) como habíamos sugerido, por cuestión de tiempo seguiremos utilizando solo Github.
+- Próxima reunión Martes 11/10 a las 20hs.
+
 
 ### **Proxima Reunión 18/10**
 
