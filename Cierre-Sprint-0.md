@@ -21,15 +21,15 @@
 **TAREA 2:** Estructuracion y estilo de cada página.
 
 	-Pagina de Inicio- Presentacion de la pagina, campo de ingreso. Maria Cuenca
-	-Link SOBRE NOSOTROS con boton que lleve----> CONTACTANOS Danna?
+	-Boton SOBRE NOSOTROS de la pagina de inicio te lleva a SOBRE NOSOTROS, incluir compromiso con la sociedad etc etc -> Danna
 	-Link de boton CONTACTANOS---> Formulario de Contacto.Danna
         -Link de Planes. Franco
         -Login o Registrarse: Registro de Usuario vendedor. Pablo
-        -Link Ayuda. Braian
+        -Braian pagina de preguntas frecuentes -> Braian
         -Link para Modificar datos del Usuario vendedor.
         -Link para crear Rifa---> que lleve al login. Vane
         -Link para editar Rifa creada. NADIE
-        -Link boton: EXPLORAR RIFAS con Rifa creada para comprar.
+        -Boton rifas actuales de la pagina de inicio te lleva a ver rifas actuales para comprar. -> Braian
         -Link para sumar premio de emprendimiento.NADIE
 	-Link crear footer donde esten los iconos redes sociales e icono de whatsapp para contactarnos. Vivi
 
