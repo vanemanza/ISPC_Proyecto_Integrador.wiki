@@ -23,3 +23,5 @@
 * Realizar actividades que correspondan al Sprint 2.
 
 ### Queda version 1 subida a rama Main.
+
+Demo de la aplicación MIRIFA.NET 
