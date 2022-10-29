@@ -1,0 +1,1 @@
+29/10: Se definen tareas y se contrata servicio de hosting
