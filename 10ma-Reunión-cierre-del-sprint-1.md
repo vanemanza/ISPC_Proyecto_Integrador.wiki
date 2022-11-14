@@ -1,4 +1,4 @@
-# REUNION CIERRE SPRINT 1 - 17/10/2022
+# SPRINT REVIEW - CIERRE SPRINT 1 - 17/10/2022
 
 1. Logramos realizar todo lo solicitado como requerimiento del Front End.
 
