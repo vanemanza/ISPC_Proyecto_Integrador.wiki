@@ -1,1 +1,1 @@
-Video: [Mirifa.net](https://drive.google.com/file/d/1uRV7CmCXFwi5KqL-o5T3gZZL1BR5jIv3/view)
+Presentación final del proyecto: [Mirifa.net](https://drive.google.com/file/d/1uRV7CmCXFwi5KqL-o5T3gZZL1BR5jIv3/view)
