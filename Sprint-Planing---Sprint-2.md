@@ -1,3 +1,5 @@
+12va Reunión 8 11 2022
+
 1. Verificamos los puntos que faltaban del Sprint 2:
 * CRUD.
 * Funcionalidad con JavaScript en formularios.
